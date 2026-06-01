@@ -1,0 +1,61 @@
+Glucose,Haemoglobin,Cholesterol,Condition
+85,15,170,Healthy
+90,14,180,Healthy
+92,14,175,Healthy
+95,15,185,Healthy
+100,13,190,Healthy
+105,14,195,Healthy
+110,13,200,Healthy
+115,12,205,Healthy
+120,12,210,Healthy
+125,13,215,Healthy
+130,12,220,Diabetes Risk
+135,12,225,Diabetes Risk
+140,11,230,Diabetes Risk
+145,11,235,Diabetes Risk
+150,11,240,Diabetes Risk
+155,10,245,Diabetes Risk
+160,10,250,Diabetes Risk
+165,10,255,Diabetes Risk
+170,10,260,Diabetes Risk
+175,9,265,Diabetes Risk
+180,9,270,High Risk
+185,9,275,High Risk
+190,8,280,High Risk
+195,8,285,High Risk
+200,8,290,High Risk
+205,8,295,High Risk
+210,7,300,High Risk
+215,7,305,High Risk
+220,7,310,High Risk
+225,6,315,High Risk
+88,15,175,Healthy
+93,14,182,Healthy
+98,13,188,Healthy
+108,13,198,Healthy
+118,12,208,Healthy
+128,12,218,Healthy
+138,11,228,Diabetes Risk
+148,11,238,Diabetes Risk
+158,10,248,Diabetes Risk
+168,10,258,Diabetes Risk
+178,9,268,High Risk
+188,8,278,High Risk
+198,8,288,High Risk
+208,7,298,High Risk
+218,7,308,High Risk
+228,6,318,High Risk
+87,15,172,Healthy
+97,14,192,Healthy
+107,13,202,Healthy
+117,12,212,Healthy
+127,12,222,Diabetes Risk
+137,11,232,Diabetes Risk
+147,11,242,Diabetes Risk
+157,10,252,Diabetes Risk
+167,10,262,Diabetes Risk
+177,9,272,High Risk
+187,8,282,High Risk
+197,8,292,High Risk
+207,7,302,High Risk
+217,7,312,High Risk
